@@ -8,11 +8,12 @@
     --alinhamento-texto-center: center;
     --alinhamento-texto-justify: justify;
     --preenchimento: 10px;
-    --corFundoUm: #f70e0e;
+    --corFundoUm: #d4f021;
     --corFundoDois: #a0a0f3;
     --corFundoTres: #0ef70e;
     --corFundoQuatro: #f70ef7;
     --corFundoCinco: #0ee8f7;
+
 }
 /*
 
@@ -46,17 +47,17 @@ https://www.flexboxdefense.com
 
 */
 .container {
-    /* display: flex; */
-    /* flex-direction: row; */
-    /* justify-content: space-between; */
-    /* align-items: center; */
-    /* flex-wrap: wrap; */
-    /* align-content: center; */
-    /* row-gap: 50px; */
-    /* column-gap: 30px; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    align-content: center;
+    row-gap: 50px;
+    column-gap: 30px;
 
     /* INDIFERENTE */
-    background-color: lightgrey;
+    background-color: rgb(191, 190, 190);
     padding: 50px;
     margin: 20px;
     height: auto;
